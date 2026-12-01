@@ -11,7 +11,6 @@ $saad = [
     'stack'      => ['Laravel', 'Vue 3', 'TypeScript', 'MySQL', 'Tailwind CSS'],
     'focus'      => ['B2B SaaS', 'multi-tenant architecture', 'authorization & permissions'],
     'built'      => ['Pyramide (B2B SaaS)', 'ALGOMED (medical management platform)'],
-    'working_on' => 'A language-learning SaaS, French first',
     'open_to'    => ['CDI', 'contract', 'freelance'],
     'work_mode'  => ['on-site', 'hybrid', 'remote'],
     'languages'  => ['Arabic', 'French', 'English'],
