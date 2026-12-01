@@ -1,4 +1,3 @@
-```md
 <h1 align="left">Saad Ennejjari <img src="https://user-images.githubusercontent.com/18350557/176309783-0785949b-9127-417c-8b55-ab5a4333674e.gif" width="30" alt="wave"></h1>
 
 **Full-Stack Developer**, Fez, Morocco. I build SaaS products that hold up in production.
@@ -7,15 +6,15 @@
 <?php
 
 $saad = [
-    'role'      => 'Full-Stack Developer',
-    'experience'=> '4+ years',
-    'stack'     => ['Laravel', 'Vue 3', 'TypeScript', 'MySQL', 'Tailwind CSS'],
-    'focus'     => ['B2B SaaS', 'multi-tenant architecture', 'authorization & permissions'],
-    'built'     => ['Pyramide (B2B SaaS)', 'ALGOMED (medical management platform)'],
-    'working_on'=> 'A language-learning SaaS, French first',
-    'open_to'   => ['CDI', 'contract', 'freelance'],
-    'work_mode' => ['on-site', 'hybrid', 'remote'],
-    'languages' => ['Arabic', 'French', 'English'],
+    'role'       => 'Full-Stack Developer',
+    'experience' => '4+ years',
+    'stack'      => ['Laravel', 'Vue 3', 'TypeScript', 'MySQL', 'Tailwind CSS'],
+    'focus'      => ['B2B SaaS', 'multi-tenant architecture', 'authorization & permissions'],
+    'built'      => ['Pyramide (B2B SaaS)', 'ALGOMED (medical management platform)'],
+    'working_on' => 'A language-learning SaaS, French first',
+    'open_to'    => ['CDI', 'contract', 'freelance'],
+    'work_mode'  => ['on-site', 'hybrid', 'remote'],
+    'languages'  => ['Arabic', 'French', 'English'],
 ];
 ```
 
@@ -44,6 +43,3 @@ $saad = [
 - Portfolio: [saadennejjari.com](https://saadennejjari.com)
 - Email: [saadennejjari7@gmail.com](mailto:saadennejjari7@gmail.com)
 - Open to full-time, contract and freelance roles
-```
-
-Si tu veux aussi le site saadennejjari.com, dis-moi le style (sombre, minimal, terminal...) et je le génère.
